@@ -1,0 +1,43 @@
+:root{--black:#000;--coal:#101010;--red:#c8102e;--gold:#d4af37;--white:#fff;--mute:#b8b8b8}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--black);color:var(--white);font:1.125rem/1.7 "Hanken Grotesk",system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+h1,h2,h3{font-family:"Archivo","Hanken Grotesk",sans-serif;font-stretch:112%;font-weight:800;line-height:1;letter-spacing:-.025em;margin:0 0 .5em}
+h1{font-size:clamp(2.8rem,9.5vw,8rem)}h2{font-size:clamp(2rem,5.5vw,4rem)}h3{font-size:1.4rem;line-height:1.15}
+a{color:inherit}a:focus-visible,.btn:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.wrap{max-width:72rem;margin:0 auto;padding:0 1.5rem}
+.top{position:absolute;inset:0 0 auto;z-index:5;display:flex;justify-content:space-between;align-items:center;padding:1.4rem clamp(1.25rem,4vw,3rem)}
+.brand{font:800 1.05rem "Archivo",sans-serif;font-stretch:112%;text-decoration:none;letter-spacing:-.01em}.brand b{color:var(--gold)}
+.top nav{display:flex;gap:1.6rem;font-weight:500}.top nav a{text-decoration:none;color:var(--mute)}.top nav a:hover{color:var(--white)}
+@media(max-width:36rem){.top nav a:not(.cta){display:none}}
+.cta{border:1.5px solid var(--gold);color:var(--gold)!important;padding:.45rem 1.1rem;border-radius:999px}
+.hero{position:relative;min-height:100svh;display:flex;align-items:flex-end;overflow:hidden;background:radial-gradient(120% 90% at 85% 15%,#5a0615 0%,#1a0207 45%,#000 75%)}
+.hero-img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.55}
+.hero::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(180deg,rgba(0,0,0,.55),rgba(0,0,0,.15) 40%,rgba(0,0,0,.9))}
+.hero .wrap{position:relative;z-index:2;padding-bottom:clamp(9rem,20vw,14rem)}
+.hero p.lead{font-size:clamp(1.1rem,2vw,1.4rem);max-width:36rem;color:#e6e6e6;margin:0 0 2rem}
+.btn{display:inline-block;background:var(--red);color:var(--white);padding:1rem 2rem;border-radius:.3rem;font-weight:700;text-decoration:none;transition:background .2s}
+.btn:hover{background:#e0132f}.btn.gold{background:var(--gold);color:#000}.btn.line{background:none;border:1.5px solid var(--white);margin-left:.7rem}
+.wave{position:absolute;left:0;bottom:-1px;width:100%;height:clamp(5rem,14vw,11rem);z-index:3}
+.wave .w{fill:var(--white)}.wave .g{fill:none;stroke:var(--gold);stroke-width:3}
+@media(prefers-reduced-motion:no-preference){.wave{animation:rise 1.6s cubic-bezier(.2,.7,.2,1) both}}
+@keyframes rise{from{transform:translateY(60%)}}
+.light{background:var(--white);color:#111;padding:clamp(4rem,10vw,8rem) 0}
+.light h2{color:#000}.light .big{font-size:clamp(1.5rem,3.2vw,2.4rem);line-height:1.3;font-weight:500;max-width:46rem}.light .big em{font-style:normal;color:var(--red);font-weight:700}
+.dark{padding:clamp(4rem,10vw,8rem) 0}
+.svc{border-top:1px solid #333;display:grid;grid-template-columns:1fr 1.4fr;gap:1rem 3rem;padding:1.8rem 0}
+.svc:last-child{border-bottom:1px solid #333}.svc h3{margin:0;color:var(--gold)}.svc p{margin:0;color:var(--mute)}
+@media(max-width:44rem){.svc{grid-template-columns:1fr}}
+.pf{background:var(--red);padding:clamp(4rem,10vw,7rem) 0}.pf p{max-width:34rem;font-size:1.25rem}
+.contact{text-align:center;padding:clamp(4rem,10vw,8rem) 0;border-top:3px solid var(--gold)}
+.contact a.mail{display:block;margin:1rem 0 2rem;font:800 clamp(1.3rem,4vw,2.6rem) "Archivo",sans-serif;font-stretch:112%;color:var(--gold);text-decoration:none;overflow-wrap:anywhere}
+footer{padding:1.5rem;text-align:center;color:#888;font-size:.9rem;border-top:1px solid #222}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(16rem,1fr));gap:2rem;margin-top:3rem}
+.two div{border-top:4px solid var(--red);padding-top:1rem}.two h3{color:#000;margin-bottom:.4rem}.two p{margin:0;color:#333}
+.svc a{color:var(--gold);font-weight:700}
+.page{padding:9rem 0 5rem;background:radial-gradient(100% 70% at 90% 0,#4a0512 0%,#000 60%)}
+form{display:grid;gap:1.1rem;max-width:38rem;margin-top:2rem}
+label{display:grid;gap:.35rem;font-weight:500}
+input,select,textarea{font:inherit;background:var(--coal);color:var(--white);border:1.5px solid #444;border-radius:.3rem;padding:.8rem 1rem}
+input:focus,select:focus,textarea:focus{border-color:var(--gold);outline:none}
+button.btn{border:0;cursor:pointer;font:inherit;font-weight:700;justify-self:start}
+.note{color:var(--mute);font-size:.95rem}
